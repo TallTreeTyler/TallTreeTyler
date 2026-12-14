@@ -34,7 +34,7 @@ BATFORGE is my independent technology initiative focused on building, deploying,
 | [BiteMap](https://github.com/TallTreeTyler/BiteMap-Showcase) | Swift, SwiftUI, Xcode | In Development |
 | [BATFORGE Homelab](https://github.com/TallTreeTyler/BATFORGE-Homelab) | Proxmox, Linux, Virtualization | Operational |
 | [Alfred Core](https://github.com/TallTreeTyler/Alfred-Core-Showcase) | Python, AI, REST APIs | Functional Prototype |
-| Alfred Presence | Three.js, JavaScript, WebGL | In Development |
+| [Alfred Core](https://github.com/TallTreeTyler/Alfred-Core-Showcase) | Python, AI, REST APIs | Functional Prototype |
 | Home Automation | Home Assistant, Node-RED | Operational |
 | Automated Media Server | Jellyfin, Bash, rsync | Operational |
 | Network Security Lab | AdGuard, DNS, Tailscale | Operational |
