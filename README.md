@@ -36,7 +36,7 @@ BATFORGE is my independent technology initiative focused on building, deploying,
 | [Alfred Core](https://github.com/TallTreeTyler/Alfred-Core-Showcase) | Python, AI, REST APIs | Functional Prototype |
 | [Alfred Core](https://github.com/TallTreeTyler/Alfred-Core-Showcase) | Python, AI, REST APIs | Functional Prototype |
 | [Home Automation](https://github.com/TallTreeTyler/BATFORGE-Home-Automation) | Home Assistant, IoT, Node-RED | Operational |
-| Automated Media Server | Jellyfin, Bash, rsync | Operational |
+| [Automated Media Server](https://github.com/TallTreeTyler/BATFORGE-Media-Server) | Linux, Jellyfin, Bash, rsync | Operational |
 | Network Security Lab | AdGuard, DNS, Tailscale | Operational |
 
 Additional project documentation is coming soon.
